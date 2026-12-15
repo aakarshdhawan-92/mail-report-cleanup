@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+~$*
+
+# Unpacked solutions and local working files
+/solution/*/
+*.log
+
+# Never commit credentials or tenant settings
+*.env
+.env*
+*secret*
+*settings*.json
