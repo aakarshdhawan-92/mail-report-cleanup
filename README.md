@@ -17,7 +17,7 @@ A scheduled Power Automate flow that removes old copies of a recurring report em
 | --- | --- |
 | [`solution/`](solution/) | Power Automate solution to import (flow, environment variables, connection references) |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version history |
-
+| [`LICENSE`](LICENSE) | MIT licence |
 ---
 
 ## What it does
